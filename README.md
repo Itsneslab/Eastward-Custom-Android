@@ -180,7 +180,7 @@ Eastward-Custom-Android/
 2. Open **Eastward Custom** to launch the dark-glass **Setup Hub**.
 3. Tap **Select `.nsp`** and choose your legally dumped Eastward `.nsp` file.
 4. Tap **Select `prod.keys`** and choose your Switch console keys.
-5. *(Optional — Snapdragon Adreno only)* Tap **Driver `.zip`** to import a Mesa Turnip Vulkan driver package.
+5. *(Optional — Snapdragon Adreno only)* Tap **Install Turnip (.zip) ★** or **Install Driver (.zip)** if you already use a custom driver. Select the Mesa Turnip ZIP without extracting it. If you used [Driver Driver](https://github.com/chosen-man/driver-driver/blob/main/docs/start/en.md), open the creator’s subfolder. If you see graphics glitches, tap **Use Phone Driver**.
 6. Tap **Run Setup** and wait for extraction, binary fixups, and SPIR-V shader translation to complete.
 7. Once ready, tap **Launch Eastward**!
 
