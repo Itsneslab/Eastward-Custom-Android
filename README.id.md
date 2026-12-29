@@ -180,7 +180,7 @@ Eastward-Custom-Android/
 2. Buka aplikasi **Eastward Custom** untuk masuk ke layar **Setup Hub**.
 3. Tekan **Select `.nsp`** lalu pilih file backup `.nsp` Eastward milikmu sendiri.
 4. Tekan **Select `prod.keys`** lalu pilih file `prod.keys` dari konsol Switch milikmu.
-5. *(Opsional — khusus Snapdragon Adreno)* Tekan **Driver `.zip`** untuk mengimpor driver Mesa Turnip.
+5. *(Opsional — khusus Snapdragon Adreno)* Ketuk **Pasang Turnip (.zip) ★** atau **Pasang Driver (.zip)** kalau kamu sudah memakai driver kustom. Pilih ZIP Mesa Turnip tanpa mengekstraknya. Kalau kamu mengunduhnya lewat [Driver Driver](https://github.com/chosen-man/driver-driver/blob/main/docs/start/id.md), buka subfolder kreator. Jika tampilan game bermasalah, ketuk **Pakai Driver Bawaan**.
 6. Tekan **Run Setup** dan tunggu proses ekstraksi, patching biner, serta kompilasi shader SPIR-V selesai.
 7. Setelah status siap, tekan **Launch Eastward** untuk mulai bermain!
 
